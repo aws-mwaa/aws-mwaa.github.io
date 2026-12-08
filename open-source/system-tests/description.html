@@ -83,6 +83,20 @@
         </ul></td>
             </tr>
             <tr>
+                <td>example_athena_engine_version</td>
+                <td>N/A</td>
+                <td>Verify athena engine version operator</td>
+                <td>
+        <ul>
+            <li>System: <a href="https://docs.aws.amazon.com/codebuild/latest/userguide/build-env-ref-compute-types.html">BUILD_GENERAL1_MEDIUM</a></li>
+            
+            
+        <li>Inline policies needed
+            <ul><li><code>{"Statement":[{"Action":["athena:CreateWorkGroup","athena:DeleteWorkGroup","athena:StartQueryExecution","athena:GetQueryExecution","athena:GetQueryResultStream"],"Effect":"Allow","Resource":"arn:aws:athena::*****:workgroup/&lt;resource_provided_as_requirement&gt;"}],"Version":"2012-10-17"}</code></li></ul>
+        </li>
+        </ul></td>
+            </tr>
+            <tr>
                 <td>example_athena_managed_query_results</td>
                 <td>N/A</td>
                 <td>Verify athena managed query results operator</td>
